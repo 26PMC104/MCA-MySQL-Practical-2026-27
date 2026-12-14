@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 02 - Database design and Implementation
 Topic        : Create tables
 Purpose      : Create tables department, doctor, patient and appointment
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 02-12-2026
 --------------------------------------------------
 */
