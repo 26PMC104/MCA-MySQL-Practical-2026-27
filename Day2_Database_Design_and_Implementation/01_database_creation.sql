@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 02 - Database design and Implementation
 Topic        : Create database
 Purpose      : Create and select database citycare_db
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 02-12-2026
 --------------------------------------------------
 */
