@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 01 - Follow up session : MySQL Basics
 Topic        : Querying Data
 Purpose      : Applying different queries on the tables
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 02-12-2026
 --------------------------------------------------
 */
