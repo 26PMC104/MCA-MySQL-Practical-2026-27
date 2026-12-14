@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 02 - Database design and Implementation
 Topic        : Insert Values
 Purpose      : Insert values into tables department, doctor, patient, appointment
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 02-12-2026
 --------------------------------------------------
 */
