@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 01 - Follow up session : MySQL Basics
 Topic        : Insert Values into database
 Purpose      : Insert values into department, student and course tables
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 02-12-2026
 --------------------------------------------------
 */
