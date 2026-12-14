@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 02 - Database design and Implementation
 Topic        : Verify Structure
 Purpose      : Verify Structure of the tables
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 02-12-2026
 --------------------------------------------------
 */
