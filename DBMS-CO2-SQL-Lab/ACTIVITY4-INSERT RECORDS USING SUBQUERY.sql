@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 03 - DML Commands and Basic SELECT Statements 
 Topic        : College Training and Placement Management System
 Purpose      : ACTIVITY 4 - Inserting records using a subquery
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 14-12-2026
 --------------------------------------------------
 */
