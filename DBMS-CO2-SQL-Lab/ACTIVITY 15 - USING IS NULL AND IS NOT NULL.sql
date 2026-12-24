@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 03 - DML Commands and Basic SELECT Statements 
 Topic        : College Training and Placement Management System
 Purpose      : ACTIVITY 15 - Using IS NULL and IS NOT NULL
-Author       : Emil Mary Thomas
+Author       : ADITHYAN SUBHASH
 Date         : 21-12-2026
 --------------------------------------------------
 */
