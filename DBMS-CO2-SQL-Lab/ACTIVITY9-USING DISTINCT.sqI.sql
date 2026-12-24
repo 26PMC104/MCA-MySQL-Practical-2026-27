@@ -4,7 +4,7 @@ Course       : MySQL Practical
 Session      : Day 03 - DML Commands and Basic SELECT Statements 
 Topic        : College Training and Placement Management System
 Purpose      : ACTIVITY 9 - Using DISTINCT
-Author       : Emil Mary Thomas
+Author       :  ADITHYAN SUBHASH
 Date         : 15-12-2026
 --------------------------------------------------
 */
